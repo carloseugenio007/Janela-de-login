@@ -1,0 +1,47 @@
+/*Estilo básico*/
+body{
+    margin: ;
+    padding: ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: aqua;
+    place-items: center;
+/*Estilização geral da caixa de login*/
+}
+.login-container{
+    background-color: #f5f5f5; /*cor de fundo*/
+    padding: 40px; 
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    width: 320px; 
+}
+.login-container h1{
+    text-align: ; /*centraliza o texto na janela de login*/
+    margin-bottom: 24px;
+    color: #333;
+}
+.login-container label{
+    font-size: 15px;
+    /*Estilo do input*/
+}
+.login-container input{
+    border-radius: 15px;
+    padding: 10px; /*Altura do input*/
+    color: black;
+    border: none;
+    border: 1px solid rgb(65, 47, 47);
+    margin-left: 2%;
+}
+/*Estilo do Botão*/
+.login-container button{
+    width: 35%; /*Largura do botão*/
+    padding: 5px; /*Altura do botão*/
+    background-color: rgb(197, 172, 141);
+    border: none; /*Sem borda*/
+    border-radius: 10px; /*botão arredondado*/
+    color: #333;
+    margin-left: 12%;
+    cursor: pointer;
+
+}
+
+
